@@ -117,6 +117,7 @@ macro_rules! define_float_funcs {
 define_float_funcs! {
     fn abs(self) -> Self => fabs/fabsf;
     fn acos(self) -> Self => acos/acosf;
+    fn atan(self) -> Self => atan/atanf;
     fn atan2(self, other: Self) -> Self => atan2/atan2f;
     fn cbrt(self) -> Self => cbrt/cbrtf;
     fn ceil(self) -> Self => ceil/ceilf;
@@ -130,10 +131,13 @@ define_float_funcs! {
     fn powi(self, n: i32) -> Self => pow/powf;
     fn powf(self, n: Self) -> Self => pow/powf;
     fn round(self) -> Self => round/roundf;
+    fn round_ties_even(self) -> Self => rint/rintf;
     fn sin(self) -> Self => sin/sinf;
     fn sin_cos(self) -> (Self, Self) => sincos/sincosf;
+    fn sinh(self) -> Self => sinh/sinhf;
     fn sqrt(self) -> Self => sqrt/sqrtf;
     fn tan(self) -> Self => tan/tanf;
+    fn tanh(self) -> Self => tanh/tanhf;
     fn trunc(self) -> Self => trunc/truncf;
 }
 
