@@ -140,6 +140,8 @@ mod rect;
 mod rounded_rect;
 mod rounded_rect_radii;
 mod shape;
+pub mod hyperbezier;
+pub mod hspline;
 pub mod simplify;
 mod size;
 pub mod spline;
@@ -181,6 +183,7 @@ pub use crate::rounded_rect::{RoundedRect, RoundedRectPathIter};
 pub use crate::rounded_rect_radii::RoundedRectRadii;
 pub use crate::shape::Shape;
 pub use crate::size::Size;
+pub use crate::hspline::HSpline;
 pub use crate::spline::{EndControls, Spline, solve_spline, solve_spline_with_ends};
 pub use crate::stroke::{
     Cap, Dashes, Join, Stroke, StrokeCtx, StrokeOptLevel, StrokeOpts, dash, stroke, stroke_with,
